@@ -3,4 +3,5 @@ Semantics and Provenance are a foci of the Phase II DataONE development effort. 
 ## Resources
 - [[Meeting Notes]]
 - IRC Channel: irc.ecoinformatics.org #dataone
-- [[DataONE Provenance WG]] Notes and Links
+- [[DataONE Provenance WG]] Notes and Links (Phase I)
+- [Use Case Summary Spreadsheet](https://docs.google.com/a/nceas.ucsb.edu/spreadsheets/d/1r0qeE7RgfYtC4Y-rGkxfFKezeyc8rRMcZ3wdn8zYZOE/edit#gid=0) for DataONE Provenance Phase II
