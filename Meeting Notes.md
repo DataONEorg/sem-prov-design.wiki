@@ -5,3 +5,5 @@
 | SemProv Weekly Meeting 2014-09-15 | https://epad.dataone.org/pad/p/20140915-semprov |
 | SemProv Weekly Meeting 2014-09-22 | https://epad.dataone.org/pad/p/20140922-semprov |
 | SemProv All Hands Meeting 2014-09-30 | https://epad.dataone.org/pad/p/20140930-semprov |
+| SemProv Schedule Meeting 2014-10-08 | https://epad.dataone.org/pad/p/20141008-semprov-schedule |
+| SemProv Weekly Meeting 2014-10-13 | https://epad.dataone.org/pad/p/20141013-semprov |
