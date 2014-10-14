@@ -7,9 +7,9 @@ These lay-out a larger vision for ecoinformatics-- where the challenges lie, and
 
 3) METADATA: Fegraus et al. (INSERT DOI) is a nice description of what constitutes "ecological metadata", as well as the EML format that supports several of the large-scale, international data repositories that we are building.  The EML specification is described in XML, and is the most common metadata spec in DataONE.
 
-4) SEMANTICS:  Madin et al. (INSERT DOI) describes some of our prior work in this area. Figure 1 depicts how we might use ontologies to "bind" or "map" or "semantically annotate" values in data to their corresponding concepts in ontologies.  This paper may be a bit harder to follow, but is an area that we will be exploring from both sides of the equation-- the existing raw data "out there" and what they might contain; and how we use ontologies to link with those raw data to enable scientists to better explore and interpret these. Ultimately, we are trying to advance technologies by linking "formal semantic descriptions of measurements" with environmental data.
+4) SEMANTICS:  Madin et al. (doi:10.1016/j.tree.2007.11.007) describes some of our prior work in this area. Figure 1 depicts how we might use ontologies to "bind" or "map" or "semantically annotate" values in data to their corresponding concepts in ontologies.  This paper may be a bit harder to follow, but is an area that we will be exploring from both sides of the equation-- the existing raw data "out there" and what they might contain; and how we use ontologies to link with those raw data to enable scientists to better explore and interpret these. Ultimately, we are trying to advance technologies by linking "formal semantic descriptions of measurements" with environmental data.
 
-5) OPEN SCIENCE: Reichman et al. (INSERT DOI) is another articulation of the need for solutions of the type we're developing within DataONE. Take a look at Figure 1-- basically we will be creating the technology and tools to make that a reality.
+5) OPEN SCIENCE: Reichman et al. (DOI: 10.1126/science.1197962) is another articulation of the need for solutions of the type we're developing within DataONE. Take a look at Figure 1-- basically we will be creating the technology and tools to make that a reality.
 
 ## B. Metadata guides:
 1). LTER
@@ -24,7 +24,7 @@ http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attribut
 1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
 
 2) Papers (this list will grow, and may be become a separate page of authoritative sources)
-Chapin, et al (INSERT DOI) is closely aligned with the measurements used in the LTER, one of the groups whose metadata we will be working with (attached).
+Chapin, et al (DOI: 10.1007/s10021-005-0105-7) is closely aligned with the measurements used in the LTER, one of the groups whose metadata we will be working with (attached).
 
 
 ## D. Catalogs we will explore:
