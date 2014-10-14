@@ -11,3 +11,35 @@ These lay-out a larger vision for ecoinformatics-- where the challenges lie, and
 
 5) OPEN SCIENCE: Reichman et al. (INSERT DOI) is another articulation of the need for solutions of the type we're developing within DataONE. Take a look at Figure 1-- basically we will be creating the technology and tools to make that a reality.
 
+## B. Metadata guides:
+1). LTER
+* Website area where the LTER info management committee collects it's guidelines. These are all created by committees of LTER site information managers): http://im.lternet.edu/im_practices/metadata/guides
+* Best practices for EML metadata (of particular interest, since EML is the most common spec used in DataONE)     http://im.lternet.edu/node/910
+
+2) Local (SBC LTER)
+* Guide to data table attributes and units in LTER datasets (still a draft, and written by me, mostly for SBC's occasional assistants handling datasets. Some of this has been incorporated into network-wide guidelines)
+http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attributes_Units_LTER_data_packages.pdf
+
+## C. Primary Production concepts
+1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
+
+2) Papers (this list will grow, and may be become a separate page of authoritative sources)
+Chapin, et al (INSERT DOI) is closely aligned with the measurements used in the LTER, one of the groups whose metadata we will be working with (attached).
+
+
+## D. Catalogs we will explore:
+1. DataONE's current web interface for searching data:
+*     https://cn.dataone.org/onemercury/ (You also arrive here from http://dataone.org/data)
+
+2. KNB (Knowledge Network for Biocomplexity)    Many of the interfaces being developed for DataONE are based on this one.
+*     https://knb.ecoinformatics.org
+    click "Data" and go to: https://knb.ecoinformatics.org/#data/page/0
+
+3. LTER catalogs. Generally, the old catalog is only metadata and pointers to data are ad hoc with the choice to include them left up to the contributor. The new catalog also holds data (not just metadata) and is planned to be our dataone member node.
+
+    
+1.     http://metacat.lternet.edu  -- catalog being phased out (="old")
+2.     http://portal.lternet.edu -- replacement ("new")
+
+
+    
