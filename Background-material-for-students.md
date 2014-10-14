@@ -28,15 +28,14 @@ Chapin, et al (INSERT DOI) is closely aligned with the measurements used in the 
 
 
 ## D. Catalogs we will explore:
-1. DataONE's current web interface for searching data:
+1) DataONE's current web interface for searching data:
 *     https://cn.dataone.org/onemercury/ (You also arrive here from http://dataone.org/data)
 
-2. KNB (Knowledge Network for Biocomplexity)    Many of the interfaces being developed for DataONE are based on this one.
+2) KNB, Knowledge Network for Biocomplexity    Many of the interfaces being developed for DataONE are based on this one.
 *     https://knb.ecoinformatics.org
     click "Data" and go to: https://knb.ecoinformatics.org/#data/page/0
 
-3. LTER catalogs. Generally, the old catalog is only metadata and pointers to data are ad hoc with the choice to include them left up to the contributor. The new catalog also holds data (not just metadata) and is planned to be our dataone member node.
-
+3) LTER catalogs. Generally, the old catalog contains only metadata and pointers to data are ad hoc with the choice to include them left up to the contributor. The new catalog also holds data (not just metadata) and is planned to be our dataone member node.
     
 1.     http://metacat.lternet.edu  -- catalog being phased out (="old")
 2.     http://portal.lternet.edu -- replacement ("new")
