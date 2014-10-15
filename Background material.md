@@ -27,14 +27,14 @@ http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attribut
 1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
 
 2) Papers (this list will grow, and may be become a separate page of authoritative sources)
-Chapin, et al (DOI: 10.1007/s10021-005-0105-7) is closely aligned with the measurements used in the LTER, one of the groups whose metadata we will be working with (attached).
+1. Chapin, et al  is closely aligned with the measurements used in the LTER. DOI: 10.1007/s10021-005-0105-7
 
 
 ### D. Catalogs
 1) DataONE's current web interface for searching data:
 *     https://cn.dataone.org/onemercury/ (You also arrive here from http://dataone.org/data)
 
-2) KNB, Knowledge Network for Biocomplexity    Many of the interfaces being developed for DataONE are based on this one.
+2) KNB, Knowledge Network for Biocomplexity.    Many of the interfaces being developed for DataONE are based on this one.
 *     https://knb.ecoinformatics.org
     click "Data" and go to: https://knb.ecoinformatics.org/#data/page/0
 
