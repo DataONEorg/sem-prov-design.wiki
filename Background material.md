@@ -1,8 +1,8 @@
-Below is introductory information, primarily for this group's graduate students (Sophie and Chase). 
+Below is introductory information, primarily for this group's graduate students (Sophie and Chase). The informatics papers lay-out a larger vision for ecoinformatics-- where the challenges lie, and how they might be resolved, and articulate both technical and sociocultural challenges.  These pieces are intended not just to inform, but to "frame" how we view the issues and their technical resolution. The metadata guides are illustrations of what is in practice now, in the LTER community. The section on Primary Production will probably grow, and could see a section on authoritative sources for the concepts we will model. The last section "Catalogs", is where one would go to try out terms from the primary production literature, like "woody biomass", 
+or "net primary production". These catalogs have considerable overlap (eg. all have LTER metadata).
 
 
 ### A. Informatics Papers
-These lay-out a larger vision for ecoinformatics-- where the challenges lie, and how they might be resolved, and articulate both technical and sociocultural challenges.  These pieces are intended not just to inform, but to "frame" how we view the issues and their technical resolution.
 
 1) OVERALL ECOINFORMATICS CHALLENGE: Jones et al.describes both the technological and cultural challenges facing ecology in this new era of extremely high bandwidth communication.  It describes the issues with heterogeneous data; the need for metadata (but ultimate inadequacy), the reasons why "semantics" and formal ontologies provide a better solution,  and finally how end-to-end scientific analyses need to be better captured in formal workflows. (DOI: 10.1146/annurev.ecolsys.37.091305.110031) 
 
