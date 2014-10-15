@@ -36,7 +36,7 @@ http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attribut
 
 2) KNB, Knowledge Network for Biocomplexity.    Many of the interfaces being developed for DataONE are based on this one.
 *     https://knb.ecoinformatics.org
-    click "Data" and go to: https://knb.ecoinformatics.org/#data/page/0
+    clicking "Data" redirects to: https://knb.ecoinformatics.org/#data/page/0
 
 3) LTER catalogs. Generally, the old catalog contains only metadata and pointers to data are ad hoc with the choice to include them left up to the contributor. The new catalog also holds data (not just metadata) and is planned to be our dataone member node.
     
