@@ -5,7 +5,13 @@ During phase I of [DataONE](http://dataone.org), the [Scientific Workflows and P
 [Link](http://www.ijdc.net/index.php/ijdc/article/view/9.2.28)
 
 * V. Cuevas-Vicenttín, B. Ludäscher, P. Missier. Scientific Workflow Provenance Searching with Authority and Quality of Service Ranking. Demo to appear at IPAW 2014.
+
 Research on graph keyword search and ranking over provenance
+
+* V Cuevas-Vicenttin, S Dey, M Wang, T Song, B Ludäscher.  Modeling and Querying Scientific Workflow Provenance in the D-OPM. WORKS Workshop at Supercomputing.
+* P Missier, S Dey, K Belhajjame, V Cuevas-Vicenttín, B Ludäscher. D-PROV: extending the PROV provenance model with workflow structure. Procs TaPP 2013.
+* S Dey, V Cuevas-Vicenttín, S Köhler, E Gribkoff, M Wang, B Ludäscher. On implementing provenance-aware regular path queries with relational query engines. GraphQ at  EDBT 2013.
+
 
 ## Data Tree of Life (DTOL)
 - Links from Saumen Day
