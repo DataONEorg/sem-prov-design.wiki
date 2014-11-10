@@ -1,8 +1,8 @@
 During phase I of [DataONE](http://dataone.org), the [Scientific Workflows and Provenance working group](https://www.dataone.org/working_groups/scientific-workflows-and-provenance-working-group) did extensive work on interoperable provenance across workflow systems, notably Kepler and Taverna.  This page contains history and notes about that activity, and links to relevant resources. Prov WG members please supplement and edit as needed.
 
 ## A summary of papers published so far by the Provenance WG
-* V. Cuevas-Vicenttín,  P. Kianmajd, B. Ludäscher, P. Missier, F. Chirigati, Y. Wei, D. Koop, S. Dey. The PBase Scientific Workow Provenance Repository. IDCC 2014.
-Implemented provenance querying and visualization prototype (Neo4J/RDF-SPARQL-Jena)
+* Cuevas-Vicenttín, Víctor, Parisa Kianmajd, Bertram Ludäscher, Paolo Missier, Fernando Chirigati, Yaxing Wei, David Koop, and Saumen Dey. “The PBase Scientific Workflow Provenance Repository.” International Journal of Digital Curation 9, no. 2 (October 30, 2014): 28–38. doi:10.2218/ijdc.v9i2.332.
+[Link](http://www.ijdc.net/index.php/ijdc/article/view/9.2.28)
 
 * V. Cuevas-Vicenttín, B. Ludäscher, P. Missier. Scientific Workflow Provenance Searching with Authority and Quality of Service Ranking. Demo to appear at IPAW 2014.
 Research on graph keyword search and ranking over provenance
