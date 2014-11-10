@@ -1,6 +1,7 @@
 During phase I of [DataONE](http://dataone.org), the [Scientific Workflows and Provenance working group](https://www.dataone.org/working_groups/scientific-workflows-and-provenance-working-group) did extensive work on interoperable provenance across workflow systems, notably Kepler and Taverna.  This page contains history and notes about that activity, and links to relevant resources. Prov WG members please supplement and edit as needed.
 
-## For a summary of papers published so far by the Provenance WG, see the [DataONE Provenance WG collection](http://www.mendeley.com/groups/491581/dataone-provenance-wg-collection/papers/) Mendeley group. 
+## Summary of papers published so far by the Provenance WG:
+please see the [DataONE Provenance WG collection](http://www.mendeley.com/groups/491581/dataone-provenance-wg-collection/papers/) Mendeley group.  _Curation work in progress!!_
 
 
 ## Data Tree of Life (DTOL)
