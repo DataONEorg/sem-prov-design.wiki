@@ -43,5 +43,10 @@ http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attribut
 1.     http://metacat.lternet.edu  -- catalog being phased out (="old")
 2.     http://portal.lternet.edu -- replacement ("new")
 
+### E. Knowledge Models (Ontology/Semantic Web)
+1. Paper providing background about Semantic Web
+2. Introduction to using Protegé to build OWL ontologies ([http://130.88.198.11/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf](http://130.88.198.11/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf))
+3. Follow-up paper about common errors using Protegé to model things
+
 
     
