@@ -47,6 +47,11 @@ http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attribut
 1. Paper providing background about Semantic Web
 2. Introduction to using Protegé to build OWL ontologies ([http://130.88.198.11/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf](http://130.88.198.11/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf))
 3. Follow-up paper about common errors using Protegé to model things
+?? DOI?
 
+4. Berners-Lee, T. J. Hendler and O. Lissila. 2001. The Semantic Web. Scientific American, May 2001. 
+ http://www.scientificamerican.com/article/the-semantic-web/
 
-    
+5.Rector, A., N. Drummond, M. Horridge,J. Rogers, H. Knublauch, R. Stevens, H. Wang, C. Wroe. 20__ OWL Pizzas:
+Practical Experience of Teaching OWL-DL: Common Errors & Common Patterns
+DOI:
