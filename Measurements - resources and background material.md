@@ -1,4 +1,7 @@
-NOTE: not the best place for this. related to page called "Background material". TODO: move to a sub-page or elsewhere.
+
+
+
+Essential Ocean Variables (EOV)
 
 "Essential Variables" are evolving. Constructed by scientific communities. These could be concepts that we want to model.
 
