@@ -14,3 +14,6 @@ The primary production community has not (to the best of my knowledge) considere
 
 Williams, M., P. A . Schwarz, B.E. LAW, J. IRVIN, M.R . KURPIUS. 2005. An improved analysis of forest carbon dynamics using data assimilation. Global Change Biology 11, 89–105. doi: 10.1111/j.1365-2486.2004.00891.x
 
+
+## MSTMiP output variables:
+http://nacp.ornl.gov/MsTMIP_variables.shtml
