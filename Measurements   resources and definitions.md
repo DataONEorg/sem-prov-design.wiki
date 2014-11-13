@@ -4,7 +4,7 @@ http://nacp.ornl.gov/MsTMIP_variables.shtml
 This is the first batch of concepts we plan to model -- mainly, the carbon flux group
 
 ## Primary production definitions
-The primary production community has not (to the best of my knowledge) considered anything resembling Essential variables. However, in addition to the mention on the "Background material page", here are some more:
+The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" (see below). However, in addition to the mention on the "Background material page", here are some more:
 
 Williams, M., P. A . Schwarz, B.E. LAW, J. IRVIN, M.R . KURPIUS. 2005. An improved analysis of forest carbon dynamics using data assimilation. Global Change Biology 11, 89–105. doi: 10.1111/j.1365-2486.2004.00891.x
 
