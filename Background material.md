@@ -56,8 +56,8 @@ DOI:10.1007/978-3-540-30202-5_5
 
 
 ## Protege and OWL
-1) Tutorial, 2011, V1.3
+### A. Tutorial, 2011, V1.3
 http://130.88.198.11/tutorials/protegeowltutorial/
 
-2) Note: there seem to be some errors in the protege tutorial! e.g, tried over and over to get it to create the closure axiom. It can't. A different version of Errata is linked from above page, but this one made me feel vindicated.
+Note: there seem to be some errors in the protege tutorial! e.g, tried over and over to get it to create the closure axiom. It can't. A different version of Errata is linked from above page, but this one made me feel vindicated.
 http://130.88.198.11/tutorials/protegeowltutorial/errata/errata_v1_1.php
