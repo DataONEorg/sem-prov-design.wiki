@@ -1,7 +1,7 @@
 Below is introductory information, primarily for this group's graduate students (Sophie and Chase). The informatics papers lay out a larger vision for ecoinformatics-- where the challenges lie, and how they might be resolved, and articulate both technical and sociocultural challenges.  These pieces are intended not just to inform, but to "frame" how we view the issues and their technical resolution. The metadata guides are illustrations of what is in practice now, in the LTER community. The section on Primary Production will probably grow, and could seed a section on authoritative sources for the concepts we will model. The last section "Catalogs", is where one would go to try out terms from the primary production literature, like "woody biomass", 
 or "net primary production". These catalogs have considerable overlap (eg. all have LTER metadata).
 
-
+## PAPERS
 ### A. Informatics Papers
 
 1) OVERALL ECOINFORMATICS CHALLENGE: Jones et al.describes both the technological and cultural challenges facing ecology in this new era of extremely high bandwidth communication.  It describes the issues with heterogeneous data; the need for metadata (but ultimate inadequacy), the reasons why "semantics" and formal ontologies provide a better solution,  and finally how end-to-end scientific analyses need to be better captured in formal workflows. (DOI: 10.1146/annurev.ecolsys.37.091305.110031) 
@@ -55,8 +55,9 @@ Practical Experience of Teaching OWL-DL: Common Errors & Common Patterns
 DOI:10.1007/978-3-540-30202-5_5
 
 
-## Protege and OWL misc
-Tutorial, 2011, V1.3
+## Protege and OWL
+1) Tutorial, 2011, V1.3
 http://130.88.198.11/tutorials/protegeowltutorial/
-Note: there seem to be some errors in the protege tutorial! e.g, tried over and over to get it to create the closure axiom. It can't. A different version of Errata is linked from above page, but this one made me feel vindicated.
+
+2) Note: there seem to be some errors in the protege tutorial! e.g, tried over and over to get it to create the closure axiom. It can't. A different version of Errata is linked from above page, but this one made me feel vindicated.
 http://130.88.198.11/tutorials/protegeowltutorial/errata/errata_v1_1.php
