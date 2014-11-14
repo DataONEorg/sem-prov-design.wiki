@@ -3,12 +3,6 @@ http://nacp.ornl.gov/MsTMIP_variables.shtml
 
 This is the first batch of concepts we plan to model -- mainly, the carbon flux group.
 
-## Protege and OWL misc
-Tutorial, 2011, V1.3
-http://130.88.198.11/tutorials/protegeowltutorial/
-Note: there seem to be some errors in the protege tutorial! e.g, tried over and over to get it to create the closure axiom. It can't. A different version of Errata is linked from above page, but this one made me feel vindicated.
-http://130.88.198.11/tutorials/protegeowltutorial/errata/errata_v1_1.php
-
 ## Primary production definitions
 The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" (see below). However, in addition to the mention on the "Background material page", here are some more:
 
