@@ -20,10 +20,14 @@ Fahey, T. J. and A. K. Knapp (eds). 2007. Principles and Standards for Measuring
 See:
 http://en.wikipedia.org/wiki/Ocean_observations
 
-Sample of how EVs evolve is here (Framework for Ocean Observing)
+http://ioc-goos-oopc.org/obs/ecv.php (Unesco)
+
+Sample of how EVs evolve is here (Framework for Ocean Observing), and has the unfortunate acronym "FOO"
 http://www.oceanobs09.net/foo/
 
 ## IOOC ocean observation variables 
-Another one, seemingly unrelated but convergent. They name "26 core ocean observing variables". The data management also shows convergence, by referring to a process which focuses on areas of societal benefit similar to the FOO:
+Another list, seemingly unrelated but converging with EOV, above. The IOOS names "26 core ocean observing variables". The data management page also shows convergence with EOV, by referring to a process which focuses on areas of societal benefit similar to the FOO:
 
 http://www.iooc.us/ocean-observations/variables/
+
+also linked from http://www.ioos.noaa.gov/qartod/welcome.html
