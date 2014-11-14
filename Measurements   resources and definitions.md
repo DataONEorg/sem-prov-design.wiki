@@ -1,7 +1,10 @@
 ## MSTMiP output variables:
 http://nacp.ornl.gov/MsTMIP_variables.shtml
 
-This is the first batch of concepts we plan to model -- mainly, the carbon flux group
+This is the first batch of concepts we plan to model -- mainly, the carbon flux group.
+
+Note: there are some errors in the protege tutorial! e.g, tried over and over to get it to create the closure axiom. It can't:
+http://130.88.198.11/tutorials/protegeowltutorial/errata/errata_v1_1.php
 
 ## Primary production definitions
 The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" (see below). However, in addition to the mention on the "Background material page", here are some more:
@@ -22,5 +25,4 @@ http://en.wikipedia.org/wiki/Ocean_observations
 
 Sample of how EVs evolve is here (Framework for Ocean Observing)
 http://www.oceanobs09.net/foo/
-
 
