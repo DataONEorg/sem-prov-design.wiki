@@ -4,7 +4,7 @@ http://nacp.ornl.gov/MsTMIP_variables.shtml
 This is the first batch of concepts we plan to model -- mainly, the carbon flux group.
 
 ## Primary production definitions
-The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" (see below). However, in addition to the mention on the "Background material page", here are some more:
+The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" or "core variables" (see below). However, in addition to the mention on the "Background material page", here are some more potential sources for definitions:
 
 Williams, M., P. A . Schwarz, B.E. LAW, J. IRVIN, M.R . KURPIUS. 2005. An improved analysis of forest carbon dynamics using data assimilation. Global Change Biology 11, 89–105. doi: 10.1111/j.1365-2486.2004.00891.x
 
@@ -23,3 +23,7 @@ http://en.wikipedia.org/wiki/Ocean_observations
 Sample of how EVs evolve is here (Framework for Ocean Observing)
 http://www.oceanobs09.net/foo/
 
+## IOOC ocean observation variables 
+Another one, seemingly unrelated but convergent. They name "26 core ocean observing variables". The data management also shows convergence, by referring to a process which focuses on areas of societal benefit similar to the FOO:
+
+http://www.iooc.us/ocean-observations/variables/
