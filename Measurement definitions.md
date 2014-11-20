@@ -9,12 +9,17 @@ This is the first batch of concepts we plan to model -- mainly, the carbon flux 
 The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" or "core variables" as some other communities have (see below). However, there still generally -agreed upon definitions. 
 
 
-## Papers
-Williams, M., P. A . Schwarz, B.E. LAW, J. IRVIN, M.R . KURPIUS. 2005. An improved analysis of forest carbon dynamics using data assimilation. Global Change Biology 11, 89–105. doi: 10.1111/j.1365-2486.2004.00891.x
+## Papers/Books
+* Chapin, et al (2006) is closely aligned with the measurements used in the LTER. DOI: 10.1007/s10021-005-0105-7
 
-Book on pprod methods used in the LTER (margaret has the UCSB library copy):
+* Williams, M., P. A . Schwarz, B.E. LAW, J. IRVIN, M.R . KURPIUS. 2005. An improved analysis of forest carbon dynamics using data assimilation. Global Change Biology 11, 89–105. doi: 10.1111/j.1365-2486.2004.00891.x
 
-Fahey, T. J. and A. K. Knapp (eds). 2007. Principles and Standards for Measuring Primary Production. Oxford University Press. isbn: 978-0-19-516866-2
+* Fahey, T. J. and A. K. Knapp (eds). 2007. Principles and Standards for Measuring Primary Production. Oxford University Press. isbn: 978-0-19-516866-2
+** Book on pprod methods used in the LTER (margaret has the UCSB library copy):
+
+
+## websites
+1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
 
 
 # OTHER, for reference only
