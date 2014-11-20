@@ -24,7 +24,7 @@ or "net primary production". These catalogs have considerable overlap (eg. all h
 http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attributes_Units_LTER_data_packages.pdf
 
 ### C. Primary Production concepts
-See the "Measurement definitions" page
+See the [[ Measurement-definitions ]] page
 
 ### D. Catalogs
 1) DataONE's current web interface for searching data:
