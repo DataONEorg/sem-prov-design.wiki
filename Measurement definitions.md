@@ -21,6 +21,9 @@ The primary production community has not (to the best of my knowledge) considere
 
 * From Bob Cook (Web site compiles a well-accepted carbon budget for the globe): http://www.globalcarbonproject.org/science/sfi.htm
 
+* ORNL DAAC description  that includes how the data were compiled and an NPP dictionary:
+http://daac.ornl.gov/NPP/npp_home.shtml
+
 # OTHER, for reference only
 ## Essential Ocean Variables (EOV)
 "Essential Variables" is a framework for identifying which measurements are most useful to the community. The climate community has identified "Essential Climate Variables (ECV); the biodiversity has started this process as well. EVs are continually evolving, and constructed by scientific communities. Adoption is voluntary. These could contain concepts that we want to model.
