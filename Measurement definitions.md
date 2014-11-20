@@ -1,11 +1,15 @@
-## MSTMiP output variables:
+# MSTMiP output variables:
+## output variables
 http://nacp.ornl.gov/MsTMIP_variables.shtml
 
 This is the first batch of concepts we plan to model -- mainly, the carbon flux group.
 
-## Primary production definitions
-The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" or "core variables" (see below). However, in addition to the mention on the "Background material page", here are some more potential sources for definitions:
+# Primary production related terms
 
+The primary production community has not (to the best of my knowledge) considered anything resembling "Essential variables" or "core variables" as some other communities have (see below). However, there still generally -agreed upon definitions. 
+
+
+## Papers
 Williams, M., P. A . Schwarz, B.E. LAW, J. IRVIN, M.R . KURPIUS. 2005. An improved analysis of forest carbon dynamics using data assimilation. Global Change Biology 11, 89–105. doi: 10.1111/j.1365-2486.2004.00891.x
 
 Book on pprod methods used in the LTER (margaret has the UCSB library copy):
@@ -13,7 +17,7 @@ Book on pprod methods used in the LTER (margaret has the UCSB library copy):
 Fahey, T. J. and A. K. Knapp (eds). 2007. Principles and Standards for Measuring Primary Production. Oxford University Press. isbn: 978-0-19-516866-2
 
 
-
+# OTHER, for reference only
 ## Essential Ocean Variables (EOV)
 "Essential Variables" is a framework for identifying which measurements are most useful to the community. The climate community has identified "Essential Climate Variables (ECV); the biodiversity has started this process as well. EVs are continually evolving, and constructed by scientific communities. Adoption is voluntary. These could contain concepts that we want to model.
 
@@ -26,7 +30,7 @@ Sample of how EVs evolve is here (Framework for Ocean Observing), and has the un
 http://www.oceanobs09.net/foo/
 
 ## IOOC ocean observation variables 
-Another list, seemingly unrelated but converging with EOV, above. The IOOS names "26 core ocean observing variables". The data management page also shows convergence with EOV, by referring to a process which focuses on areas of societal benefit similar to the FOO:
+Another list, seemingly unrelated to but converging with EOV, above. The IOOS names "26 core ocean observing variables". The data management page also shows convergence with EOV, by referring to a process which focuses on areas of societal benefit similar to the FOO:
 
 http://www.iooc.us/ocean-observations/variables/
 
