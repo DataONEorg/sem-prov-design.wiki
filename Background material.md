@@ -24,11 +24,7 @@ or "net primary production". These catalogs have considerable overlap (eg. all h
 http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attributes_Units_LTER_data_packages.pdf
 
 ### C. Primary Production concepts
-1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
-
-2) Papers: this list will grow, and may be become a separate page of authoritative sources.
-* Chapin, et al (2006) is closely aligned with the measurements used in the LTER. DOI: 10.1007/s10021-005-0105-7
-
+See the "Measurement definitions" page
 
 ### D. Catalogs
 1) DataONE's current web interface for searching data:
