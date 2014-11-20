@@ -21,6 +21,7 @@ The primary production community has not (to the best of my knowledge) considere
 ## websites
 1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
 
+2) From Bob Cook (Web site compiles a well-accepted carbon budget for the globe): http://www.globalcarbonproject.org/science/sfi.htm
 
 # OTHER, for reference only
 ## Essential Ocean Variables (EOV)
