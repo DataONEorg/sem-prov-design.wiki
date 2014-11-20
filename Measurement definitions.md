@@ -1,8 +1,14 @@
 # MSTMiP output variables:
 ## output variables
-http://nacp.ornl.gov/MsTMIP_variables.shtml
+Webpage with a list of the first batch of concepts we plan to model -- mainly, the groups labeled "carbon flux" and "carbon pools".
+* http://nacp.ornl.gov/MsTMIP_variables.shtml
 
-This is the first batch of concepts we plan to model -- mainly, the carbon flux group.
+Overview paper
+* Huntzinger, D. N. et al., The North American Carbon Program Multi-Scale Synthesis and Terrestrial Model Intercomparison Project - Part 1: Overview and experimental design, Geosci. Model Dev., 6, 2121-2133, 2013.	10.5194/gmd-6-2121-2013
+
+Notes:
+* figure 2 has a dendrogram of models that might be useful for 'modeling the models'
+* figure 3 has dendrograms showing differences in parameterization of energy, carbon, vegetation, and nitrogen process dynamics (we are not dealing with nitrogen here)
 
 # Primary production related terms
 
@@ -19,9 +25,9 @@ The primary production community has not (to the best of my knowledge) considere
 
 
 ## websites
-1) Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
+* Introduction to global carbon cycling:   http://earthobservatory.nasa.gov/Features/CarbonCycle/
 
-2) From Bob Cook (Web site compiles a well-accepted carbon budget for the globe): http://www.globalcarbonproject.org/science/sfi.htm
+* From Bob Cook (Web site compiles a well-accepted carbon budget for the globe): http://www.globalcarbonproject.org/science/sfi.htm
 
 # OTHER, for reference only
 ## Essential Ocean Variables (EOV)
