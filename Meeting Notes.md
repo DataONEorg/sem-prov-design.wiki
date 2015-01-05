@@ -16,3 +16,4 @@
 | SemProv Weekly Meeting 2014-12-01 | https://epad.dataone.org/pad/p/20141201-semprov |
 | SemProv Weekly Meeting 2014-12-08 | https://epad.dataone.org/pad/p/20141208-semprov |
 | SemProv Weekly Meeting 2014-12-15 | https://epad.dataone.org/pad/p/20141215-semprov |
+| SemProv Weekly Meeting 2015-01-05 | https://epad.dataone.org/pad/p/20150105-semprov |
