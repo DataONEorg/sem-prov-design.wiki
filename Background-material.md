@@ -14,7 +14,10 @@ or "net primary production". These catalogs have considerable overlap (eg. all h
 
 5) OPEN SCIENCE: Reichman et al. is another articulation of the need for solutions of the type we're developing within DataONE. Take a look at Figure 1-- basically we will be creating the technology and tools to make that a reality (DOI: 10.1126/science.1197962) 
 
-### B. Metadata guides
+### B. Onology papers
+EVNO: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3904460/
+
+### C. Metadata guides
 1). LTER
 * Website area where the LTER info management committee collects its guidelines, all created by committees of LTER site information managers: http://im.lternet.edu/im_practices/metadata/guides
 * Best practices for EML metadata:  http://im.lternet.edu/node/910
@@ -26,7 +29,7 @@ http://sbc.lternet.edu/external/InformationManagement/documents/SBC/SBC_Attribut
 ### C. Primary Production concepts
 See the [[ Measurement-definitions ]] page
 
-### D. Catalogs
+### E. Catalogs
 1) DataONE's current web interface for searching data:
 *     https://cn.dataone.org/onemercury/ (You also arrive here from http://dataone.org/data)
 
@@ -39,7 +42,7 @@ See the [[ Measurement-definitions ]] page
 1.     http://metacat.lternet.edu  -- catalog being phased out (="old")
 2.     http://portal.lternet.edu -- replacement ("new")
 
-### E. Knowledge Models (Ontology/Semantic Web)
+### F. Knowledge Models (Ontology/Semantic Web)
 1. Paper providing background about Semantic Web
 
 2. Introduction to using Protegé to build OWL ontologies ([http://130.88.198.11/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf](http://130.88.198.11/tutorials/protegeowltutorial/resources/ProtegeOWLTutorialP4_v1_3.pdf))
