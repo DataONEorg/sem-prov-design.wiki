@@ -42,3 +42,4 @@
 | SemProv Weekly Meeting 2015-08-24 | https://epad.dataone.org/pad/p/20150824-semprov |
 | SemProv Weekly Meeting 2015-09-14 | https://epad.dataone.org/pad/p/20150914-semprov |
 | SemProv Weekly Meeting 2015-09-21 | https://epad.dataone.org/pad/p/20150921-semprov |
+| SemProv Weekly Meeting 2015-09-28 | https://epad.dataone.org/pad/p/20150928-semprov |
