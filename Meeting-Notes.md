@@ -73,3 +73,4 @@
 | SemProv Weekly Meeting 2016-07-13 | https://epad.dataone.org/pad/p/20160713-semprov |
 | SemProv Weekly Meeting 2016-07-27 | https://epad.dataone.org/pad/p/20160727-semprov |
 | SemProv Weekly Meeting 2016-08-03 | https://epad.dataone.org/pad/p/20160803-semprov |
+| SemProv Weekly Meeting 2016-08-24 | https://epad.dataone.org/pad/p/20160824-semprov |
