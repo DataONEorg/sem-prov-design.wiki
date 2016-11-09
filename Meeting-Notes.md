@@ -80,3 +80,4 @@
 | SemProv Weekly Meeting 2016-10-12 | https://epad.dataone.org/pad/p/20161012-semprov |
 | SemProv Weekly Meeting 2016-10-19 | https://epad.dataone.org/pad/p/20161019-semprov |
 | SemProv Weekly Meeting 2016-10-26 | https://epad.dataone.org/pad/p/20161026-semprov |
+| SemProv Weekly Meeting 2016-11-09 | https://epad.dataone.org/pad/p/20161109-semprov |
