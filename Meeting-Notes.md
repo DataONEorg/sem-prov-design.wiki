@@ -84,3 +84,4 @@
 | SemProv Weekly Meeting 2016-11-16 | https://epad.dataone.org/pad/p/20161116-semprov |
 | SemProv Weekly Meeting 2016-11-30 | https://epad.dataone.org/pad/p/20161130-semprov |
 | SemProv Weekly Meeting 2017-01-18 | https://epad.dataone.org/pad/p/20170118-semprov |
+| SemProv Weekly Meeting 2017-01-25 | https://epad.dataone.org/pad/p/20170125-semprov |
