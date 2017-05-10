@@ -91,3 +91,4 @@
 | SemProv Weekly Meeting 2017-04-19 | https://epad.dataone.org/pad/p/20170419-semprov |
 | SemProv Weekly Meeting 2017-04-26 | https://epad.dataone.org/pad/p/20170426-semprov |
 | SemProv Weekly Meeting 2017-05-03 | https://epad.dataone.org/pad/p/20170503-semprov |
+| SemProv Weekly Meeting 2017-05-10 | https://hpad.dataone.org/EYYwTArADCAcEFooDMoFMEBYBsbGwEYwwEBmATlgHYBDGq4WcqkIA=== |
